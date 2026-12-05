@@ -1,0 +1,16 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+
+# Variables sensibles
+.env
+
+# Editores
+.vscode/
+.idea/
+.DS_Store
